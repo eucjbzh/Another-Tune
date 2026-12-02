@@ -1,7 +1,5 @@
 package net.derpanddum.anothertune.item;
 
-import com.blakebr0.mysticalagriculture.api.crop.CropTier;
-import com.blakebr0.mysticalagriculture.item.EssenceItem;
 import net.derpanddum.anothertune.AnotherTune;
 import net.derpanddum.anothertune.sound.ModSounds;
 import net.minecraft.world.item.*;
@@ -232,8 +230,6 @@ public class ModItems {
 
     public static final RegistryObject<Item> ALTARSOFAPOSTASY = ITEMS.register("altars_of_apostasy_music_disc",
             () -> new RecordItem(6, ModSounds.ALTARSOFAPOSTASY, new Item.Properties().stacksTo(1),6820));
-
-    public static final RegistryObject<Item> MIKU_ESSENCE = ITEMS.register("miku_essence", () -> new EssenceItem(CropTier.ELEMENTAL));
 
     public static final RegistryObject<Item> FRAUDBASE = ITEMS.register("fraud_base_music_disc", () -> new Item(new Item.Properties().stacksTo(1)));
 

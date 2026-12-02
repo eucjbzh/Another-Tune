@@ -103,7 +103,6 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.ALTARSOFAPOSTASY.get());
                         pOutput.accept(ModItems.NI4NI.get());
 
-                        pOutput.accept(ModItems.MIKU_ESSENCE.get());
                         pOutput.accept(ModItems.MOSIMOSI.get());
                         pOutput.accept(ModItems.SUNSETOFSEVENSUNS.get());
                         pOutput.accept(ModItems.DOUBLEDGASTERSTHEME.get());
