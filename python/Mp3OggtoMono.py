@@ -1,4 +1,3 @@
-import audioread
 from pydub import AudioSegment
 import tkinter
 import os
@@ -15,7 +14,6 @@ def convert(inputpath, outputpath, title):
 
     mono_audio = song.set_channels(1)
 
-    base_name = os.path.basename(inputpath)
     output_filename = f"{title}.ogg".lower().replace(" ", "")
 
     # 3. Join the directory path with the new file name

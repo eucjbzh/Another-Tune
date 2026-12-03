@@ -261,6 +261,8 @@ public class ModItems {
             () -> new RecordItem(6, ModSounds.THECYBERGRIND, new Item.Properties().stacksTo(1),6100));
     public static final RegistryObject<Item> BLOODSHEDSANCTUARY = ITEMS.register("bloodshed_sanctuary_music_disc",
             () -> new RecordItem(6, ModSounds.BLOODSHEDSANCTUARY, new Item.Properties().stacksTo(1),6220));
+    public static final RegistryObject<Item> RUNNINGINTHENINTIES = ITEMS.register("running_in_the_ninties_music_disc",
+            () -> new RecordItem(6, ModSounds.RUNNINGINTHENINTIES, new Item.Properties().stacksTo(1),5698));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

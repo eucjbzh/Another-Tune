@@ -123,6 +123,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.PURPLECOINSGREENMIX);
         simpleItem(ModItems.THECYBERGRIND);
         simpleItem(ModItems.BLOODSHEDSANCTUARY);
+        simpleItem(ModItems.RUNNINGINTHENINTIES);
 
     }
 

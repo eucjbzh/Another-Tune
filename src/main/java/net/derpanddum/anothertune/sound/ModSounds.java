@@ -104,6 +104,7 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> PURPLECOINSGREENMIX = registerSoundEvents("purplecoinsgreenmix");
     public static final RegistryObject<SoundEvent> THECYBERGRIND = registerSoundEvents("thecybergrind");
     public static final RegistryObject<SoundEvent> BLOODSHEDSANCTUARY = registerSoundEvents("bloodshedsanctuary");
+    public static final RegistryObject<SoundEvent> RUNNINGINTHENINTIES = registerSoundEvents("runningintheninties");
 
     private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(AnotherTune.MOD_ID, name)));

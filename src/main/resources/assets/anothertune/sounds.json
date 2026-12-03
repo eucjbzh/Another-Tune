@@ -715,4 +715,22 @@
     }
   ]
 }
+
+  ,"runninginthe90s": {
+     "sounds": [
+      {
+        "name": "anothertune:runninginthe90s",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"runningintheninties": {
+     "sounds": [
+      {
+        "name": "anothertune:runningintheninties",
+        "stream": true
+      }
+    ]
+  }
 }
