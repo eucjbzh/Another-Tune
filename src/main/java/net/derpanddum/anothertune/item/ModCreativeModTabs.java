@@ -117,6 +117,10 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.THECYBERGRIND.get());
                         pOutput.accept(ModItems.BLOODSHEDSANCTUARY.get());
                         pOutput.accept(ModItems.RUNNINGINTHENINTIES.get());
+                        pOutput.accept(ModItems.SINGASONGABOUTHOPESANDDREAMS.get());
+                        pOutput.accept(ModItems.TWINSOULSCHANGETHEWORLD.get());
+                        pOutput.accept(ModItems.SBURBANJUNGLE.get());
+                        pOutput.accept(ModItems.ROCKINGWITHKEITH.get());
                     })
                     .build());
 

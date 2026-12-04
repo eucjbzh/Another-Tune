@@ -105,6 +105,10 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> THECYBERGRIND = registerSoundEvents("thecybergrind");
     public static final RegistryObject<SoundEvent> BLOODSHEDSANCTUARY = registerSoundEvents("bloodshedsanctuary");
     public static final RegistryObject<SoundEvent> RUNNINGINTHENINTIES = registerSoundEvents("runningintheninties");
+    public static final RegistryObject<SoundEvent> SINGASONGABOUTHOPESANDDREAMS = registerSoundEvents("singasongabouthopesanddreams");
+    public static final RegistryObject<SoundEvent> TWINSOULSCHANGETHEWORLD = registerSoundEvents("twinsoulschangetheworld");
+    public static final RegistryObject<SoundEvent> SBURBANJUNGLE = registerSoundEvents("sburbanjungle");
+    public static final RegistryObject<SoundEvent> ROCKINGWITHKEITH = registerSoundEvents("rockingwithkeith");
 
     private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(AnotherTune.MOD_ID, name)));

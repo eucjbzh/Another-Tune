@@ -724,4 +724,40 @@
       }
     ]
   }
+
+  ,"singasongabouthopesanddreams": {
+     "sounds": [
+      {
+        "name": "anothertune:singasongabouthopesanddreams",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"twinsoulschangetheworld": {
+     "sounds": [
+      {
+        "name": "anothertune:twinsoulschangetheworld",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"sburbanjungle": {
+     "sounds": [
+      {
+        "name": "anothertune:sburbanjungle",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"rockingwithkeith": {
+     "sounds": [
+      {
+        "name": "anothertune:rockingwithkeith",
+        "stream": true
+      }
+    ]
+  }
 }

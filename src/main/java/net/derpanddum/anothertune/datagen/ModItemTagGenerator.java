@@ -113,6 +113,10 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.THECYBERGRIND.get());
         ItemTagList.add(ModItems.BLOODSHEDSANCTUARY.get());
         ItemTagList.add(ModItems.RUNNINGINTHENINTIES.get());
+        ItemTagList.add(ModItems.SINGASONGABOUTHOPESANDDREAMS.get());
+        ItemTagList.add(ModItems.TWINSOULSCHANGETHEWORLD.get());
+        ItemTagList.add(ModItems.SBURBANJUNGLE.get());
+        ItemTagList.add(ModItems.ROCKINGWITHKEITH.get());
         this.tag(ItemTags.MUSIC_DISCS)
                 .add(ItemTagList.toArray(new Item[0]));
 
