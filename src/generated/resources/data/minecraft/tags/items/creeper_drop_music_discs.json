@@ -87,7 +87,6 @@
     "anothertune:the_cybergrind_music_disc",
     "anothertune:bloodshed_sanctuary_music_disc",
     "anothertune:running_in_the_ninties_music_disc",
-<<<<<<< HEAD
     "anothertune:deja_vu_music_disc",
     "anothertune:changes_music_disc",
     "anothertune:when_the_sun_goes_down_music_disc",
@@ -95,12 +94,10 @@
     "anothertune:space_boy_music_disc",
     "anothertune:killing_my_love_music_disc",
     "anothertune:like_a_thunder_music_disc",
-    "anothertune:love_is_in_danger_music_disc"
-=======
+    "anothertune:love_is_in_danger_music_disc",
     "anothertune:sing_a_song_about_hopes_and_dreams_music_disc",
     "anothertune:twin_souls_change_the_world_music_disc",
     "anothertune:sburban_jungle_music_disc",
     "anothertune:rocking_with_keith_music_disc"
->>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
   ]
 }

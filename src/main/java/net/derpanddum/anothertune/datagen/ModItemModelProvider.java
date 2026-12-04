@@ -124,7 +124,6 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.THECYBERGRIND);
         simpleItem(ModItems.BLOODSHEDSANCTUARY);
         simpleItem(ModItems.RUNNINGINTHENINTIES);
-<<<<<<< HEAD
         simpleItem(ModItems.DEJAVU);
         simpleItem(ModItems.CHANGES);
         simpleItem(ModItems.WHENTHESUNGOESDOWN);
@@ -133,12 +132,10 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.KILLINGMYLOVE);
         simpleItem(ModItems.LIKEATHUNDER);
         simpleItem(ModItems.LOVEISINDANGER);
-=======
         simpleItem(ModItems.SINGASONGABOUTHOPESANDDREAMS);
         simpleItem(ModItems.TWINSOULSCHANGETHEWORLD);
         simpleItem(ModItems.SBURBANJUNGLE);
         simpleItem(ModItems.ROCKINGWITHKEITH);
->>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
 
     }
 

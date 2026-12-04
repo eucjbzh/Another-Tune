@@ -1,9 +1,3 @@
-<<<<<<< HEAD
-// 1.20.1	2026-12-03T20:32:34.5080705	Tags for minecraft:item mod id anothertune
-319b609c3802a349dabaa61f5feb0e47961970eb data/minecraft/tags/items/creeper_drop_music_discs.json
-319b609c3802a349dabaa61f5feb0e47961970eb data/minecraft/tags/items/music_discs.json
-=======
-// 1.20.1	2026-12-03T18:36:14.5839194	Tags for minecraft:item mod id anothertune
-2ad47695e8c247799712b571f63426f1ba67d1b9 data/minecraft/tags/items/creeper_drop_music_discs.json
-2ad47695e8c247799712b571f63426f1ba67d1b9 data/minecraft/tags/items/music_discs.json
->>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
+// 1.20.1	2026-12-03T20:42:26.8686726	Tags for minecraft:item mod id anothertune
+1ef4d594234246b342b97fe391520914482640cb data/minecraft/tags/items/creeper_drop_music_discs.json
+1ef4d594234246b342b97fe391520914482640cb data/minecraft/tags/items/music_discs.json
