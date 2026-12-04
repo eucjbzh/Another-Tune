@@ -113,6 +113,14 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.THECYBERGRIND.get());
         ItemTagList.add(ModItems.BLOODSHEDSANCTUARY.get());
         ItemTagList.add(ModItems.RUNNINGINTHENINTIES.get());
+        ItemTagList.add(ModItems.DEJAVU.get());
+        ItemTagList.add(ModItems.CHANGES.get());
+        ItemTagList.add(ModItems.WHENTHESUNGOESDOWN.get());
+        ItemTagList.add(ModItems.HEARTBEAT.get());
+        ItemTagList.add(ModItems.SPACEBOY.get());
+        ItemTagList.add(ModItems.KILLINGMYLOVE.get());
+        ItemTagList.add(ModItems.LIKEATHUNDER.get());
+        ItemTagList.add(ModItems.LOVEISINDANGER.get());
         this.tag(ItemTags.MUSIC_DISCS)
                 .add(ItemTagList.toArray(new Item[0]));
 

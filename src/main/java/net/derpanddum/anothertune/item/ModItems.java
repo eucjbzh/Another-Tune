@@ -263,6 +263,22 @@ public class ModItems {
             () -> new RecordItem(6, ModSounds.BLOODSHEDSANCTUARY, new Item.Properties().stacksTo(1),6220));
     public static final RegistryObject<Item> RUNNINGINTHENINTIES = ITEMS.register("running_in_the_ninties_music_disc",
             () -> new RecordItem(6, ModSounds.RUNNINGINTHENINTIES, new Item.Properties().stacksTo(1),5698));
+    public static final RegistryObject<Item> DEJAVU = ITEMS.register("deja_vu_music_disc",
+            () -> new RecordItem(6, ModSounds.DEJAVU, new Item.Properties().stacksTo(1),5212));
+    public static final RegistryObject<Item> CHANGES = ITEMS.register("changes_music_disc",
+            () -> new RecordItem(6, ModSounds.CHANGES, new Item.Properties().stacksTo(1),5964));
+    public static final RegistryObject<Item> WHENTHESUNGOESDOWN = ITEMS.register("when_the_sun_goes_down_music_disc",
+            () -> new RecordItem(6, ModSounds.WHENTHESUNGOESDOWN, new Item.Properties().stacksTo(1),5836));
+    public static final RegistryObject<Item> HEARTBEAT = ITEMS.register("heartbeat_music_disc",
+            () -> new RecordItem(6, ModSounds.HEARTBEAT, new Item.Properties().stacksTo(1),6108));
+    public static final RegistryObject<Item> SPACEBOY = ITEMS.register("space_boy_music_disc",
+            () -> new RecordItem(6, ModSounds.SPACEBOY, new Item.Properties().stacksTo(1),5910));
+    public static final RegistryObject<Item> KILLINGMYLOVE = ITEMS.register("killing_my_love_music_disc",
+            () -> new RecordItem(6, ModSounds.KILLINGMYLOVE, new Item.Properties().stacksTo(1),7608));
+    public static final RegistryObject<Item> LIKEATHUNDER = ITEMS.register("like_a_thunder_music_disc",
+            () -> new RecordItem(6, ModSounds.LIKEATHUNDER, new Item.Properties().stacksTo(1),6852));
+    public static final RegistryObject<Item> LOVEISINDANGER = ITEMS.register("love_is_in_danger_music_disc",
+            () -> new RecordItem(6, ModSounds.LOVEISINDANGER, new Item.Properties().stacksTo(1),6336));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

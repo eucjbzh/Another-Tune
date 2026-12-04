@@ -724,4 +724,76 @@
       }
     ]
   }
+
+  ,"dejavu": {
+     "sounds": [
+      {
+        "name": "anothertune:dejavu",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"changes": {
+     "sounds": [
+      {
+        "name": "anothertune:changes",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"whenthesungoesdown": {
+     "sounds": [
+      {
+        "name": "anothertune:whenthesungoesdown",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"heartbeat": {
+     "sounds": [
+      {
+        "name": "anothertune:heartbeat",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"spaceboy": {
+     "sounds": [
+      {
+        "name": "anothertune:spaceboy",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"killingmylove": {
+     "sounds": [
+      {
+        "name": "anothertune:killingmylove",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"likeathunder": {
+     "sounds": [
+      {
+        "name": "anothertune:likeathunder",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"loveisindanger": {
+     "sounds": [
+      {
+        "name": "anothertune:loveisindanger",
+        "stream": true
+      }
+    ]
+  }
 }
