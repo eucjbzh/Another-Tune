@@ -105,6 +105,7 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> THECYBERGRIND = registerSoundEvents("thecybergrind");
     public static final RegistryObject<SoundEvent> BLOODSHEDSANCTUARY = registerSoundEvents("bloodshedsanctuary");
     public static final RegistryObject<SoundEvent> RUNNINGINTHENINTIES = registerSoundEvents("runningintheninties");
+<<<<<<< HEAD
     public static final RegistryObject<SoundEvent> DEJAVU = registerSoundEvents("dejavu");
     public static final RegistryObject<SoundEvent> CHANGES = registerSoundEvents("changes");
     public static final RegistryObject<SoundEvent> WHENTHESUNGOESDOWN = registerSoundEvents("whenthesungoesdown");
@@ -113,6 +114,12 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> KILLINGMYLOVE = registerSoundEvents("killingmylove");
     public static final RegistryObject<SoundEvent> LIKEATHUNDER = registerSoundEvents("likeathunder");
     public static final RegistryObject<SoundEvent> LOVEISINDANGER = registerSoundEvents("loveisindanger");
+=======
+    public static final RegistryObject<SoundEvent> SINGASONGABOUTHOPESANDDREAMS = registerSoundEvents("singasongabouthopesanddreams");
+    public static final RegistryObject<SoundEvent> TWINSOULSCHANGETHEWORLD = registerSoundEvents("twinsoulschangetheworld");
+    public static final RegistryObject<SoundEvent> SBURBANJUNGLE = registerSoundEvents("sburbanjungle");
+    public static final RegistryObject<SoundEvent> ROCKINGWITHKEITH = registerSoundEvents("rockingwithkeith");
+>>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
 
     private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(AnotherTune.MOD_ID, name)));

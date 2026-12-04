@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "anothertune:item/sing_a_song_about_hopes_and_dreams_music_disc"
+  }
+}

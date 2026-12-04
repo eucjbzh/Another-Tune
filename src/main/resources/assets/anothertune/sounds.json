@@ -725,33 +725,55 @@
     ]
   }
 
+<<<<<<< HEAD
   ,"dejavu": {
      "sounds": [
       {
         "name": "anothertune:dejavu",
+=======
+  ,"singasongabouthopesanddreams": {
+     "sounds": [
+      {
+        "name": "anothertune:singasongabouthopesanddreams",
+>>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
         "stream": true
       }
     ]
   }
 
+<<<<<<< HEAD
   ,"changes": {
      "sounds": [
       {
         "name": "anothertune:changes",
+=======
+  ,"twinsoulschangetheworld": {
+     "sounds": [
+      {
+        "name": "anothertune:twinsoulschangetheworld",
+>>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
         "stream": true
       }
     ]
   }
 
+<<<<<<< HEAD
   ,"whenthesungoesdown": {
      "sounds": [
       {
         "name": "anothertune:whenthesungoesdown",
+=======
+  ,"sburbanjungle": {
+     "sounds": [
+      {
+        "name": "anothertune:sburbanjungle",
+>>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
         "stream": true
       }
     ]
   }
 
+<<<<<<< HEAD
   ,"heartbeat": {
      "sounds": [
       {
@@ -792,6 +814,12 @@
      "sounds": [
       {
         "name": "anothertune:loveisindanger",
+=======
+  ,"rockingwithkeith": {
+     "sounds": [
+      {
+        "name": "anothertune:rockingwithkeith",
+>>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
         "stream": true
       }
     ]

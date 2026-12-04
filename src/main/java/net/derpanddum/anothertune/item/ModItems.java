@@ -279,6 +279,14 @@ public class ModItems {
             () -> new RecordItem(6, ModSounds.LIKEATHUNDER, new Item.Properties().stacksTo(1),6852));
     public static final RegistryObject<Item> LOVEISINDANGER = ITEMS.register("love_is_in_danger_music_disc",
             () -> new RecordItem(6, ModSounds.LOVEISINDANGER, new Item.Properties().stacksTo(1),6336));
+    public static final RegistryObject<Item> SINGASONGABOUTHOPESANDDREAMS = ITEMS.register("sing_a_song_about_hopes_and_dreams_music_disc",
+            () -> new RecordItem(6, ModSounds.SINGASONGABOUTHOPESANDDREAMS, new Item.Properties().stacksTo(1),3080));
+    public static final RegistryObject<Item> TWINSOULSCHANGETHEWORLD = ITEMS.register("twin_souls_change_the_world_music_disc",
+            () -> new RecordItem(6, ModSounds.TWINSOULSCHANGETHEWORLD, new Item.Properties().stacksTo(1),4420));
+    public static final RegistryObject<Item> SBURBANJUNGLE = ITEMS.register("sburban_jungle_music_disc",
+            () -> new RecordItem(6, ModSounds.SBURBANJUNGLE, new Item.Properties().stacksTo(1),4388));
+    public static final RegistryObject<Item> ROCKINGWITHKEITH = ITEMS.register("rocking_with_keith_music_disc",
+            () -> new RecordItem(6, ModSounds.ROCKINGWITHKEITH, new Item.Properties().stacksTo(1),6722));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

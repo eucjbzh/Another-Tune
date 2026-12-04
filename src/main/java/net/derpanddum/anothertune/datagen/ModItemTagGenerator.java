@@ -113,6 +113,7 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.THECYBERGRIND.get());
         ItemTagList.add(ModItems.BLOODSHEDSANCTUARY.get());
         ItemTagList.add(ModItems.RUNNINGINTHENINTIES.get());
+<<<<<<< HEAD
         ItemTagList.add(ModItems.DEJAVU.get());
         ItemTagList.add(ModItems.CHANGES.get());
         ItemTagList.add(ModItems.WHENTHESUNGOESDOWN.get());
@@ -121,6 +122,12 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.KILLINGMYLOVE.get());
         ItemTagList.add(ModItems.LIKEATHUNDER.get());
         ItemTagList.add(ModItems.LOVEISINDANGER.get());
+=======
+        ItemTagList.add(ModItems.SINGASONGABOUTHOPESANDDREAMS.get());
+        ItemTagList.add(ModItems.TWINSOULSCHANGETHEWORLD.get());
+        ItemTagList.add(ModItems.SBURBANJUNGLE.get());
+        ItemTagList.add(ModItems.ROCKINGWITHKEITH.get());
+>>>>>>> 51413cfd14292a85acd08794278f109bd04b26e2
         this.tag(ItemTags.MUSIC_DISCS)
                 .add(ItemTagList.toArray(new Item[0]));
 
