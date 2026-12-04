@@ -190,7 +190,7 @@ def add():
         print(recipefile)
         shutil.copy(recipefile, dest_dir2 / f"{title.lower().replace(" ", "_")}.json")
     Mp3OggtoMono.convert(soundfile, f"{rootjava}/src/main/resources/assets/anothertune/sounds", titleclassfriendly)
-    shutil.copy(imagefile, dest_dir / f"{title.lower().replace(" ", "_") + "_music_disc"}.png")
+    shutil.copy(imagefile, dest_dir / f"{titleclassfriendly.lower().replace(" ", "_") + "_music_disc"}.png")
     updateall(title, author, str(ticks))
 
 def main():

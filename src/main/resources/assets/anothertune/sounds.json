@@ -760,4 +760,31 @@
       }
     ]
   }
+
+  ,"cutiemewmewmagic": {
+     "sounds": [
+      {
+        "name": "anothertune:cutiemewmewmagic",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"cutiegreengreenmagic": {
+     "sounds": [
+      {
+        "name": "anothertune:cutiegreengreenmagic",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"spaceiscool": {
+     "sounds": [
+      {
+        "name": "anothertune:spaceiscool",
+        "stream": true
+      }
+    ]
+  }
 }

@@ -121,6 +121,9 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.TWINSOULSCHANGETHEWORLD.get());
                         pOutput.accept(ModItems.SBURBANJUNGLE.get());
                         pOutput.accept(ModItems.ROCKINGWITHKEITH.get());
+                        pOutput.accept(ModItems.CUTIEMEWMEWMAGIC.get());
+                        pOutput.accept(ModItems.CUTIEGREENGREENMAGIC.get());
+                        pOutput.accept(ModItems.SPACEISCOOL.get());
                     })
                     .build());
 

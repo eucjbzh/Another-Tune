@@ -128,6 +128,9 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.TWINSOULSCHANGETHEWORLD);
         simpleItem(ModItems.SBURBANJUNGLE);
         simpleItem(ModItems.ROCKINGWITHKEITH);
+        simpleItem(ModItems.CUTIEMEWMEWMAGIC);
+        simpleItem(ModItems.CUTIEGREENGREENMAGIC);
+        simpleItem(ModItems.SPACEISCOOL);
 
     }
 
