@@ -105,6 +105,14 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> THECYBERGRIND = registerSoundEvents("thecybergrind");
     public static final RegistryObject<SoundEvent> BLOODSHEDSANCTUARY = registerSoundEvents("bloodshedsanctuary");
     public static final RegistryObject<SoundEvent> RUNNINGINTHENINTIES = registerSoundEvents("runningintheninties");
+    public static final RegistryObject<SoundEvent> DEJAVU = registerSoundEvents("dejavu");
+    public static final RegistryObject<SoundEvent> CHANGES = registerSoundEvents("changes");
+    public static final RegistryObject<SoundEvent> WHENTHESUNGOESDOWN = registerSoundEvents("whenthesungoesdown");
+    public static final RegistryObject<SoundEvent> HEARTBEAT = registerSoundEvents("heartbeat");
+    public static final RegistryObject<SoundEvent> SPACEBOY = registerSoundEvents("spaceboy");
+    public static final RegistryObject<SoundEvent> KILLINGMYLOVE = registerSoundEvents("killingmylove");
+    public static final RegistryObject<SoundEvent> LIKEATHUNDER = registerSoundEvents("likeathunder");
+    public static final RegistryObject<SoundEvent> LOVEISINDANGER = registerSoundEvents("loveisindanger");
     public static final RegistryObject<SoundEvent> SINGASONGABOUTHOPESANDDREAMS = registerSoundEvents("singasongabouthopesanddreams");
     public static final RegistryObject<SoundEvent> TWINSOULSCHANGETHEWORLD = registerSoundEvents("twinsoulschangetheworld");
     public static final RegistryObject<SoundEvent> SBURBANJUNGLE = registerSoundEvents("sburbanjungle");

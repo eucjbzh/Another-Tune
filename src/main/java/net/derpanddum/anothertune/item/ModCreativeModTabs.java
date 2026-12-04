@@ -117,6 +117,14 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.THECYBERGRIND.get());
                         pOutput.accept(ModItems.BLOODSHEDSANCTUARY.get());
                         pOutput.accept(ModItems.RUNNINGINTHENINTIES.get());
+                        pOutput.accept(ModItems.DEJAVU.get());
+                        pOutput.accept(ModItems.CHANGES.get());
+                        pOutput.accept(ModItems.WHENTHESUNGOESDOWN.get());
+                        pOutput.accept(ModItems.HEARTBEAT.get());
+                        pOutput.accept(ModItems.SPACEBOY.get());
+                        pOutput.accept(ModItems.KILLINGMYLOVE.get());
+                        pOutput.accept(ModItems.LIKEATHUNDER.get());
+                        pOutput.accept(ModItems.LOVEISINDANGER.get());
                         pOutput.accept(ModItems.SINGASONGABOUTHOPESANDDREAMS.get());
                         pOutput.accept(ModItems.TWINSOULSCHANGETHEWORLD.get());
                         pOutput.accept(ModItems.SBURBANJUNGLE.get());

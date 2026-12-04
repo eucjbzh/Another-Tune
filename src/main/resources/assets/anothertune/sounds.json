@@ -725,7 +725,15 @@
     ]
   }
 
-  ,"singasongabouthopesanddreams": {
+  ,"dejavu": {
+  "sounds": [
+    {
+      "name": "anothertune:dejavu",
+      "stream": true
+    }
+  ]
+}
+ ,       "singasongabouthopesanddreams": {
      "sounds": [
       {
         "name": "anothertune:singasongabouthopesanddreams",
@@ -734,25 +742,90 @@
     ]
   }
 
-  ,"twinsoulschangetheworld": {
+  ,"changes": {
+        "sounds": [
+          {
+            "name": "anothertune:changes",
+            "stream": true
+          }
+        ]
+      }
+
+        ,"twinsoulschangetheworld": {
+        "sounds": [
+          {
+            "name": "anothertune:twinsoulschangetheworld",
+            "stream": true
+          }
+        ]
+      }
+
+
+  ,"whenthesungoesdown": {
+        "sounds": [
+          {
+            "name": "anothertune:whenthesungoesdown",
+            "stream": true
+          }
+        ]
+      }
+
+       , "sburbanjungle": {
+        "sounds": [
+          {
+            "name": "anothertune:sburbanjungle",
+            "stream": true
+          }
+        ]
+      }
+
+
+  ,"heartbeat": {
      "sounds": [
       {
-        "name": "anothertune:twinsoulschangetheworld",
+        "name": "anothertune:heartbeat",
         "stream": true
       }
     ]
   }
 
-  ,"sburbanjungle": {
+  ,"spaceboy": {
      "sounds": [
       {
-        "name": "anothertune:sburbanjungle",
+        "name": "anothertune:spaceboy",
         "stream": true
       }
     ]
   }
 
-  ,"rockingwithkeith": {
+  ,"killingmylove": {
+     "sounds": [
+      {
+        "name": "anothertune:killingmylove",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"likeathunder": {
+     "sounds": [
+      {
+        "name": "anothertune:likeathunder",
+        "stream": true
+      }
+    ]
+  }
+
+  ,"loveisindanger": {
+        "sounds": [
+          {
+            "name": "anothertune:loveisindanger",
+            "stream": true
+          }
+        ]
+      }
+
+     ,"rockingwithkeith": {
      "sounds": [
       {
         "name": "anothertune:rockingwithkeith",

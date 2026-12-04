@@ -124,6 +124,14 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.THECYBERGRIND);
         simpleItem(ModItems.BLOODSHEDSANCTUARY);
         simpleItem(ModItems.RUNNINGINTHENINTIES);
+        simpleItem(ModItems.DEJAVU);
+        simpleItem(ModItems.CHANGES);
+        simpleItem(ModItems.WHENTHESUNGOESDOWN);
+        simpleItem(ModItems.HEARTBEAT);
+        simpleItem(ModItems.SPACEBOY);
+        simpleItem(ModItems.KILLINGMYLOVE);
+        simpleItem(ModItems.LIKEATHUNDER);
+        simpleItem(ModItems.LOVEISINDANGER);
         simpleItem(ModItems.SINGASONGABOUTHOPESANDDREAMS);
         simpleItem(ModItems.TWINSOULSCHANGETHEWORLD);
         simpleItem(ModItems.SBURBANJUNGLE);
