@@ -134,8 +134,7 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.SPACEISCOOL.get());
                         pOutput.accept(ModItems.VESSELACHARASONG.get());
                         pOutput.accept(ModItems.WORNOUTTAPESTALLYHOVERSION.get());
-
-
+                        pOutput.accept(ModItems.BOWSETTE.get());
                     })
                     .build());
 

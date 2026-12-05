@@ -146,104 +146,69 @@
   "item.anothertune.altars_of_apostasy_music_disc.desc": "§4Heaven Pierce Her - Altars Of Apostasy",
   "item.anothertune.ni4ni_music_disc": "§bMusic Disc",
   "item.anothertune.ni4ni_music_disc.desc": "Vylet Pony - NI4NI",
-  "creativetab.tutorial_tab": "Another Tune"
-
-
-
-
-,
+  "creativetab.tutorial_tab": "Another Tune",
   "item.anothertune.mosi_mosi_music_disc": "§bMusic Disc",
-  "item.anothertune.mosi_mosi_music_disc.desc": "mosi mosi - Sasane"
-
-,  "item.anothertune.sunset_of_seven_suns_music_disc": "§bMusic Disc",
-  "item.anothertune.sunset_of_seven_suns_music_disc.desc": "Sunset of Seven Suns - Toby Fox"
-
-,  "item.anothertune.double_d_gasters_theme_music_disc": "§bMusic Disc",
-  "item.anothertune.double_d_gasters_theme_music_disc.desc": "Double D Gasters Theme - Tricky Tony"
-
-,  "item.anothertune.boom_boom_boom_boom_music_disc": "§bMusic Disc",
-  "item.anothertune.boom_boom_boom_boom_music_disc.desc": "Boom Boom Boom Boom - Vengaboys"
-
-,  "item.anothertune.running_sky_music_disc": "§bMusic Disc",
-  "item.anothertune.running_sky_music_disc.desc": "Running Sky - Toby Fox"
-
-,  "item.anothertune.tv_time_music_disc": "§bMusic Disc",
-  "item.anothertune.tv_time_music_disc.desc": "TV Time - Toby Fox"
-
-,  "item.anothertune.flower_man_music_disc": "§bMusic Disc",
-  "item.anothertune.flower_man_music_disc.desc": "Flower Man - Toby Fox"
-
-,  "item.anothertune.black_knife_music_disc": "§bMusic Disc",
-  "item.anothertune.black_knife_music_disc.desc": "Black Knife - Toby Fox"
-
-,  "item.anothertune.fallen_angel_music_disc": "§4Music Disc",
+  "item.anothertune.mosi_mosi_music_disc.desc": "mosi mosi - Sasane",
+  "item.anothertune.sunset_of_seven_suns_music_disc": "§bMusic Disc",
+  "item.anothertune.sunset_of_seven_suns_music_disc.desc": "Sunset of Seven Suns - Toby Fox",
+  "item.anothertune.double_d_gasters_theme_music_disc": "§bMusic Disc",
+  "item.anothertune.double_d_gasters_theme_music_disc.desc": "Double D Gasters Theme - Tricky Tony",
+  "item.anothertune.boom_boom_boom_boom_music_disc": "§bMusic Disc",
+  "item.anothertune.boom_boom_boom_boom_music_disc.desc": "Boom Boom Boom Boom - Vengaboys",
+  "item.anothertune.running_sky_music_disc": "§bMusic Disc",
+  "item.anothertune.running_sky_music_disc.desc": "Running Sky - Toby Fox",
+  "item.anothertune.tv_time_music_disc": "§bMusic Disc",
+  "item.anothertune.tv_time_music_disc.desc": "TV Time - Toby Fox",
+  "item.anothertune.flower_man_music_disc": "§bMusic Disc",
+  "item.anothertune.flower_man_music_disc.desc": "Flower Man - Toby Fox",
+  "item.anothertune.black_knife_music_disc": "§bMusic Disc",
+  "item.anothertune.black_knife_music_disc.desc": "Black Knife - Toby Fox",
+  "item.anothertune.fallen_angel_music_disc": "§4Music Disc",
   "item.anothertune.fallen_angel_music_disc.desc": "§4Heaven Pierce Her - Fallen Angel",
-
   "item.anothertune.story_of_a_warrior_music_disc": "§bMusic Disc",
-  "item.anothertune.story_of_a_warrior_music_disc.desc": "Story of a Warrior - John Michael Howell"
-
-,  "item.anothertune.purple_coins_green_mix_music_disc": "§bMusic Disc",
+  "item.anothertune.story_of_a_warrior_music_disc.desc": "Story of a Warrior - John Michael Howell",
+  "item.anothertune.purple_coins_green_mix_music_disc": "§bMusic Disc",
   "item.anothertune.purple_coins_green_mix_music_disc.desc": "Purple Coins Green Mix - Juno Songs",
-
-   "item.anothertune.the_cybergrind_music_disc": "§bMusic Disc",
+  "item.anothertune.the_cybergrind_music_disc": "§bMusic Disc",
   "item.anothertune.the_cybergrind_music_disc.desc": "The CyberGrind - Meganeko",
-
   "item.anothertune.bloodshed_sanctuary_music_disc": "§4Music Disc",
-  "item.anothertune.bloodshed_sanctuary_music_disc.desc": "§4Bloodshed Sanctuary - TheManBeHisLa"
-
-,  "item.anothertune.running_in_the_ninties_music_disc": "§bMusic Disc",
-  "item.anothertune.running_in_the_ninties_music_disc.desc": "Max Coveri - Running in the 90's"
-
-,  "item.anothertune.deja_vu_music_disc": "§bMusic Disc",
-  "item.anothertune.deja_vu_music_disc.desc": "Dave Rogers - DEJA VU"
-
-,  "item.anothertune.changes_music_disc": "§bMusic Disc",
-  "item.anothertune.changes_music_disc.desc": "Betty Blue - Changes"
-
-,  "item.anothertune.when_the_sun_goes_down_music_disc": "§bMusic Disc",
-  "item.anothertune.when_the_sun_goes_down_music_disc.desc": "KEN BLAST - When The Sun Goes Down"
-
-,  "item.anothertune.heartbeat_music_disc": "§bMusic Disc",
-  "item.anothertune.heartbeat_music_disc.desc": "Nathalie, Bratt Sinclaire - Heartbeat"
-
-,  "item.anothertune.space_boy_music_disc": "§bMusic Disc",
-  "item.anothertune.space_boy_music_disc.desc": "Dave Rogers - SPACE BOY"
-
-,  "item.anothertune.killing_my_love_music_disc": "§bMusic Disc",
-  "item.anothertune.killing_my_love_music_disc.desc": "Leslie Parrish - Killing My Love"
-
-,  "item.anothertune.like_a_thunder_music_disc": "§bMusic Disc",
-  "item.anothertune.like_a_thunder_music_disc.desc": "Max Coveri - Like A Thunder"
-
-,  "item.anothertune.love_is_in_danger_music_disc": "§bMusic Disc",
-  "item.anothertune.love_is_in_danger_music_disc.desc": "Priscilla - Love Is In Danger"
-,
+  "item.anothertune.bloodshed_sanctuary_music_disc.desc": "§4Bloodshed Sanctuary - TheManBeHisLa",
+  "item.anothertune.running_in_the_ninties_music_disc": "§bMusic Disc",
+  "item.anothertune.running_in_the_ninties_music_disc.desc": "Max Coveri - Running in the 90's",
+  "item.anothertune.deja_vu_music_disc": "§bMusic Disc",
+  "item.anothertune.deja_vu_music_disc.desc": "Dave Rogers - DEJA VU",
+  "item.anothertune.changes_music_disc": "§bMusic Disc",
+  "item.anothertune.changes_music_disc.desc": "Betty Blue - Changes",
+  "item.anothertune.when_the_sun_goes_down_music_disc": "§bMusic Disc",
+  "item.anothertune.when_the_sun_goes_down_music_disc.desc": "KEN BLAST - When The Sun Goes Down",
+  "item.anothertune.heartbeat_music_disc": "§bMusic Disc",
+  "item.anothertune.heartbeat_music_disc.desc": "Nathalie, Bratt Sinclaire - Heartbeat",
+  "item.anothertune.space_boy_music_disc": "§bMusic Disc",
+  "item.anothertune.space_boy_music_disc.desc": "Dave Rogers - SPACE BOY",
+  "item.anothertune.killing_my_love_music_disc": "§bMusic Disc",
+  "item.anothertune.killing_my_love_music_disc.desc": "Leslie Parrish - Killing My Love",
+  "item.anothertune.like_a_thunder_music_disc": "§bMusic Disc",
+  "item.anothertune.like_a_thunder_music_disc.desc": "Max Coveri - Like A Thunder",
+  "item.anothertune.love_is_in_danger_music_disc": "§bMusic Disc",
+  "item.anothertune.love_is_in_danger_music_disc.desc": "Priscilla - Love Is In Danger",
   "item.anothertune.sing_a_song_about_hopes_and_dreams_music_disc": "§bMusic Disc",
-  "item.anothertune.sing_a_song_about_hopes_and_dreams_music_disc.desc": "Silvagunner - Sing a Song about Hopes and Dreams"
-
-,  "item.anothertune.twin_souls_change_the_world_music_disc": "§bMusic Disc",
-  "item.anothertune.twin_souls_change_the_world_music_disc.desc": "Silvagunner - TWIN SOULS CHANGE THE WORLD"
-
-,  "item.anothertune.sburban_jungle_music_disc": "§bMusic Disc",
-  "item.anothertune.sburban_jungle_music_disc.desc": "Micheal Guy Bowman - Sburban Jungle"
-
-,  "item.anothertune.rocking_with_keith_music_disc": "§bMusic Disc",
-  "item.anothertune.rocking_with_keith_music_disc.desc": "Panchiko - Rocking with Keith"
-
-,  "item.anothertune.cutie_mew_mew_magic_music_disc": "§bMusic Disc",
-  "item.anothertune.cutie_mew_mew_magic_music_disc.desc": "Toby Fox (Ft. Camellia) - Cutie Mew Mew Magic"
-
-,  "item.anothertune.cutie_green_green_magic_music_disc": "§bMusic Disc",
-  "item.anothertune.cutie_green_green_magic_music_disc.desc": "Chai Tea Leaves - Cutie Green Green Magic"
-
-,  "item.anothertune.space_is_cool_music_disc": "§bMusic Disc",
-  "item.anothertune.space_is_cool_music_disc.desc": "Markiplier/Schmoyoho - Space is Cool!"
-
-,  "item.anothertune.vessel__a_chara_song_music_disc": "§bMusic Disc",
-  "item.anothertune.vessel__a_chara_song_music_disc.desc": "Chai Tea Leaves + Fefeb - Vessel - A Chara Song"
-
-,  "item.anothertune.worn_out_tapes_tallyho_version_music_disc": "§bMusic Disc",
-  "item.anothertune.worn_out_tapes_tallyho_version_music_disc.desc": "UNBEATABLE - Worn Out Tapes [Tally-ho version]"
-
-
+  "item.anothertune.sing_a_song_about_hopes_and_dreams_music_disc.desc": "Silvagunner - Sing a Song about Hopes and Dreams",
+  "item.anothertune.twin_souls_change_the_world_music_disc": "§bMusic Disc",
+  "item.anothertune.twin_souls_change_the_world_music_disc.desc": "Silvagunner - TWIN SOULS CHANGE THE WORLD",
+  "item.anothertune.sburban_jungle_music_disc": "§bMusic Disc",
+  "item.anothertune.sburban_jungle_music_disc.desc": "Micheal Guy Bowman - Sburban Jungle",
+  "item.anothertune.rocking_with_keith_music_disc": "§bMusic Disc",
+  "item.anothertune.rocking_with_keith_music_disc.desc": "Panchiko - Rocking with Keith",
+  "item.anothertune.cutie_mew_mew_magic_music_disc": "§bMusic Disc",
+  "item.anothertune.cutie_mew_mew_magic_music_disc.desc": "Toby Fox (Ft. Camellia) - Cutie Mew Mew Magic",
+  "item.anothertune.cutie_green_green_magic_music_disc": "§bMusic Disc",
+  "item.anothertune.cutie_green_green_magic_music_disc.desc": "Chai Tea Leaves - Cutie Green Green Magic",
+  "item.anothertune.space_is_cool_music_disc": "§bMusic Disc",
+  "item.anothertune.space_is_cool_music_disc.desc": "Markiplier/Schmoyoho - Space is Cool!",
+  "item.anothertune.vessel__a_chara_song_music_disc": "§bMusic Disc",
+  "item.anothertune.vessel__a_chara_song_music_disc.desc": "Chai Tea Leaves + Fefeb - Vessel - A Chara Song",
+  "item.anothertune.worn_out_tapes_tallyho_version_music_disc": "§bMusic Disc",
+  "item.anothertune.worn_out_tapes_tallyho_version_music_disc.desc": "UNBEATABLE - Worn Out Tapes [Tally-ho version]",
+  "item.anothertune.bowsette_music_disc": "§bMusic Disc",
+  "item.anothertune.bowsette_music_disc.desc": "ChalkEaters - Bowsette"
 }

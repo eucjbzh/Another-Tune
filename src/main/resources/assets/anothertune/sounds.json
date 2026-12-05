@@ -835,9 +835,17 @@
   }
 
   ,"cutiemewmewmagic": {
+  "sounds": [
+    {
+      "name": "anothertune:cutiemewmewmagic",
+      "stream": true
+    }
+  ]
+}
+  ,"bowsette": {
      "sounds": [
       {
-        "name": "anothertune:cutiemewmewmagic",
+        "name": "anothertune:bowsette",
         "stream": true
       }
     ]

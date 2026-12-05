@@ -297,8 +297,8 @@ public class ModItems {
             () -> new RecordItem(6, ModSounds.VESSELACHARASONG, new Item.Properties().stacksTo(1),6621));
     public static final RegistryObject<Item> WORNOUTTAPESTALLYHOVERSION = ITEMS.register("worn_out_tapes_tallyho_version_music_disc",
             () -> new RecordItem(6, ModSounds.WORNOUTTAPESTALLYHOVERSION, new Item.Properties().stacksTo(1),4616));
-
-
+    public static final RegistryObject<Item> BOWSETTE = ITEMS.register("bowsette_music_disc",
+            () -> new RecordItem(6, ModSounds.BOWSETTE, new Item.Properties().stacksTo(1),4804));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

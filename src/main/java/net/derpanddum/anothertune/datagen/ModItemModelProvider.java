@@ -141,8 +141,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.SPACEISCOOL);
         simpleItem(ModItems.VESSELACHARASONG);
         simpleItem(ModItems.WORNOUTTAPESTALLYHOVERSION);
-
-
+        simpleItem(ModItems.BOWSETTE);
 
     }
 
