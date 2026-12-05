@@ -131,6 +131,36 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.VESSELACHARASONG.get());
         ItemTagList.add(ModItems.WORNOUTTAPESTALLYHOVERSION.get());
         ItemTagList.add(ModItems.BOWSETTE.get());
+        ItemTagList.add(ModItems.JOURNYTOTHEONE.get());
+        ItemTagList.add(ModItems.BOOGIEBACK.get());
+        ItemTagList.add(ModItems.BELIEVE.get());
+        ItemTagList.add(ModItems.BACKU.get());
+        ItemTagList.add(ModItems.AFTERTHERAIN.get());
+        ItemTagList.add(ModItems.MYFAVORITEWINGS.get());
+        ItemTagList.add(ModItems.MIRAGE.get());
+        ItemTagList.add(ModItems.LIKEABIRD.get());
+        ItemTagList.add(ModItems.LIBERTY.get());
+        ItemTagList.add(ModItems.DREAMWORLD.get());
+        ItemTagList.add(ModItems.PIANOLOGIC.get());
+        ItemTagList.add(ModItems.CHORDS.get());
+        ItemTagList.add(ModItems.LOTUSINDAM.get());
+        ItemTagList.add(ModItems.EXPONENTIALTIMELINE.get());
+        ItemTagList.add(ModItems.LETMESEEYOURMIND.get());
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         this.tag(ItemTags.MUSIC_DISCS)
                 .add(ItemTagList.toArray(new Item[0]));
 

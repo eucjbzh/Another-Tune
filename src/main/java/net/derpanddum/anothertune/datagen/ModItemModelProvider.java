@@ -142,6 +142,36 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.VESSELACHARASONG);
         simpleItem(ModItems.WORNOUTTAPESTALLYHOVERSION);
         simpleItem(ModItems.BOWSETTE);
+        simpleItem(ModItems.JOURNYTOTHEONE);
+        simpleItem(ModItems.BOOGIEBACK);
+        simpleItem(ModItems.BELIEVE);
+        simpleItem(ModItems.BACKU);
+        simpleItem(ModItems.AFTERTHERAIN);
+        simpleItem(ModItems.MYFAVORITEWINGS);
+        simpleItem(ModItems.MIRAGE);
+        simpleItem(ModItems.LIKEABIRD);
+        simpleItem(ModItems.LIBERTY);
+        simpleItem(ModItems.DREAMWORLD);
+        simpleItem(ModItems.PIANOLOGIC);
+        simpleItem(ModItems.CHORDS);
+        simpleItem(ModItems.LOTUSINDAM);
+        simpleItem(ModItems.EXPONENTIALTIMELINE);
+        simpleItem(ModItems.LETMESEEYOURMIND);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     }
 

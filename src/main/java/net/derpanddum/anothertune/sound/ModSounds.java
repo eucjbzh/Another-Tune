@@ -123,6 +123,36 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> VESSELACHARASONG = registerSoundEvents("vesselacharasong");
     public static final RegistryObject<SoundEvent> WORNOUTTAPESTALLYHOVERSION = registerSoundEvents("wornouttapestallyhoversion");
     public static final RegistryObject<SoundEvent> BOWSETTE = registerSoundEvents("bowsette");
+    public static final RegistryObject<SoundEvent> JOURNYTOTHEONE = registerSoundEvents("journytotheone");
+    public static final RegistryObject<SoundEvent> BOOGIEBACK = registerSoundEvents("boogieback");
+    public static final RegistryObject<SoundEvent> BELIEVE = registerSoundEvents("believe");
+    public static final RegistryObject<SoundEvent> BACKU = registerSoundEvents("backu");
+    public static final RegistryObject<SoundEvent> AFTERTHERAIN = registerSoundEvents("aftertherain");
+    public static final RegistryObject<SoundEvent> MYFAVORITEWINGS = registerSoundEvents("myfavoritewings");
+    public static final RegistryObject<SoundEvent> MIRAGE = registerSoundEvents("mirage");
+    public static final RegistryObject<SoundEvent> LIKEABIRD = registerSoundEvents("likeabird");
+    public static final RegistryObject<SoundEvent> LIBERTY = registerSoundEvents("liberty");
+    public static final RegistryObject<SoundEvent> DREAMWORLD = registerSoundEvents("dreamworld");
+    public static final RegistryObject<SoundEvent> PIANOLOGIC = registerSoundEvents("pianologic");
+    public static final RegistryObject<SoundEvent> CHORDS = registerSoundEvents("chords");
+    public static final RegistryObject<SoundEvent> LOTUSINDAM = registerSoundEvents("lotusindam");
+    public static final RegistryObject<SoundEvent> EXPONENTIALTIMELINE = registerSoundEvents("exponentialtimeline");
+    public static final RegistryObject<SoundEvent> LETMESEEYOURMIND = registerSoundEvents("letmeseeyourmind");
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(AnotherTune.MOD_ID, name)));

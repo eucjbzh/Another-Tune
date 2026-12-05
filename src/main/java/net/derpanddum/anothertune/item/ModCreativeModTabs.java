@@ -135,6 +135,36 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.VESSELACHARASONG.get());
                         pOutput.accept(ModItems.WORNOUTTAPESTALLYHOVERSION.get());
                         pOutput.accept(ModItems.BOWSETTE.get());
+                        pOutput.accept(ModItems.JOURNYTOTHEONE.get());
+                        pOutput.accept(ModItems.BOOGIEBACK.get());
+                        pOutput.accept(ModItems.BELIEVE.get());
+                        pOutput.accept(ModItems.BACKU.get());
+                        pOutput.accept(ModItems.AFTERTHERAIN.get());
+                        pOutput.accept(ModItems.MYFAVORITEWINGS.get());
+                        pOutput.accept(ModItems.MIRAGE.get());
+                        pOutput.accept(ModItems.LIKEABIRD.get());
+                        pOutput.accept(ModItems.LIBERTY.get());
+                        pOutput.accept(ModItems.DREAMWORLD.get());
+                        pOutput.accept(ModItems.PIANOLOGIC.get());
+                        pOutput.accept(ModItems.CHORDS.get());
+                        pOutput.accept(ModItems.LOTUSINDAM.get());
+                        pOutput.accept(ModItems.EXPONENTIALTIMELINE.get());
+                        pOutput.accept(ModItems.LETMESEEYOURMIND.get());
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
                     })
                     .build());
 

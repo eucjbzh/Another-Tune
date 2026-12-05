@@ -888,4 +888,154 @@
     ]
   }
 
+
+  ,"journytotheone": {
+     "sounds": [
+      {
+        "name": "anothertune:journytotheone",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"boogieback": {
+     "sounds": [
+      {
+        "name": "anothertune:boogieback",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"believe": {
+     "sounds": [
+      {
+        "name": "anothertune:believe",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"backu": {
+     "sounds": [
+      {
+        "name": "anothertune:backu",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"aftertherain": {
+     "sounds": [
+      {
+        "name": "anothertune:aftertherain",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"myfavoritewings": {
+     "sounds": [
+      {
+        "name": "anothertune:myfavoritewings",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"mirage": {
+     "sounds": [
+      {
+        "name": "anothertune:mirage",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"likeabird": {
+     "sounds": [
+      {
+        "name": "anothertune:likeabird",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"liberty": {
+     "sounds": [
+      {
+        "name": "anothertune:liberty",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"dreamworld": {
+     "sounds": [
+      {
+        "name": "anothertune:dreamworld",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"pianologic": {
+     "sounds": [
+      {
+        "name": "anothertune:pianologic",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"chords": {
+     "sounds": [
+      {
+        "name": "anothertune:chords",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"lotusindam": {
+     "sounds": [
+      {
+        "name": "anothertune:lotusindam",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"exponentialtimeline": {
+     "sounds": [
+      {
+        "name": "anothertune:exponentialtimeline",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"letmeseeyourmind": {
+     "sounds": [
+      {
+        "name": "anothertune:letmeseeyourmind",
+        "stream": true
+      }
+    ]
+  }
+
 }
