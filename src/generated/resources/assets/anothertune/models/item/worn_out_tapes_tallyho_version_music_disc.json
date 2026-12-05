@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "anothertune:item/worn_out_tapes_tallyho_version_music_disc"
+  }
+}

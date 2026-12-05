@@ -132,6 +132,10 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.CUTIEMEWMEWMAGIC.get());
                         pOutput.accept(ModItems.CUTIEGREENGREENMAGIC.get());
                         pOutput.accept(ModItems.SPACEISCOOL.get());
+                        pOutput.accept(ModItems.VESSELACHARASONG.get());
+                        pOutput.accept(ModItems.WORNOUTTAPESTALLYHOVERSION.get());
+
+
                     })
                     .build());
 

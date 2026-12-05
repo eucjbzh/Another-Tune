@@ -120,6 +120,10 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> CUTIEMEWMEWMAGIC = registerSoundEvents("cutiemewmewmagic");
     public static final RegistryObject<SoundEvent> CUTIEGREENGREENMAGIC = registerSoundEvents("cutiegreengreenmagic");
     public static final RegistryObject<SoundEvent> SPACEISCOOL = registerSoundEvents("spaceiscool");
+    public static final RegistryObject<SoundEvent> VESSELACHARASONG = registerSoundEvents("vesselacharasong");
+    public static final RegistryObject<SoundEvent> WORNOUTTAPESTALLYHOVERSION = registerSoundEvents("wornouttapestallyhoversion");
+
+
 
     private static RegistryObject<SoundEvent> registerSoundEvents(String name) {
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(new ResourceLocation(AnotherTune.MOD_ID, name)));

@@ -860,4 +860,24 @@
       }
     ]
   }
+
+  ,"vesselacharasong": {
+     "sounds": [
+      {
+        "name": "anothertune:vesselacharasong",
+        "stream": true
+      }
+    ]
+  }
+
+
+  ,"wornouttapestallyhoversion": {
+     "sounds": [
+      {
+        "name": "anothertune:wornouttapestallyhoversion",
+        "stream": true
+      }
+    ]
+  }
+
 }

@@ -128,6 +128,10 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.CUTIEMEWMEWMAGIC.get());
         ItemTagList.add(ModItems.CUTIEGREENGREENMAGIC.get());
         ItemTagList.add(ModItems.SPACEISCOOL.get());
+        ItemTagList.add(ModItems.VESSELACHARASONG.get());
+        ItemTagList.add(ModItems.WORNOUTTAPESTALLYHOVERSION.get());
+
+
         this.tag(ItemTags.MUSIC_DISCS)
                 .add(ItemTagList.toArray(new Item[0]));
 
