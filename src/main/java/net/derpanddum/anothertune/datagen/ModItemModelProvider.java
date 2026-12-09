@@ -157,6 +157,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.LOTUSINDAM);
         simpleItem(ModItems.EXPONENTIALTIMELINE);
         simpleItem(ModItems.LETMESEEYOURMIND);
+        simpleItem(ModItems.BADPIGGIES);
 
 
 

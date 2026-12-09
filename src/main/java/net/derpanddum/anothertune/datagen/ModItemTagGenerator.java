@@ -146,6 +146,7 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.LOTUSINDAM.get());
         ItemTagList.add(ModItems.EXPONENTIALTIMELINE.get());
         ItemTagList.add(ModItems.LETMESEEYOURMIND.get());
+        ItemTagList.add(ModItems.BADPIGGIES.get());
 
 
 

@@ -1038,4 +1038,13 @@
     ]
   }
 
+
+  ,"badpiggies": {
+     "sounds": [
+      {
+        "name": "anothertune:badpiggies",
+        "stream": true
+      }
+    ]
+  }
 }

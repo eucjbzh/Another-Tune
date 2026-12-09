@@ -329,6 +329,8 @@ public class ModItems {
             () -> new RecordItem(6, ModSounds.EXPONENTIALTIMELINE, new Item.Properties().stacksTo(1),3417));
     public static final RegistryObject<Item> LETMESEEYOURMIND = ITEMS.register("let_me_see_your_mind_music_disc",
             () -> new RecordItem(6, ModSounds.LETMESEEYOURMIND, new Item.Properties().stacksTo(1),3717));
+    public static final RegistryObject<Item> BADPIGGIES = ITEMS.register("bad_piggies_music_disc",
+            () -> new RecordItem(6, ModSounds.BADPIGGIES, new Item.Properties().stacksTo(1),3212));
 
 
 

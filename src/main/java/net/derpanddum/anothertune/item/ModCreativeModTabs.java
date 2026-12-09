@@ -150,6 +150,7 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.LOTUSINDAM.get());
                         pOutput.accept(ModItems.EXPONENTIALTIMELINE.get());
                         pOutput.accept(ModItems.LETMESEEYOURMIND.get());
+                        pOutput.accept(ModItems.BADPIGGIES.get());
 
 
 

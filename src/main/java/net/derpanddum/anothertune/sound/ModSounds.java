@@ -138,6 +138,7 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> LOTUSINDAM = registerSoundEvents("lotusindam");
     public static final RegistryObject<SoundEvent> EXPONENTIALTIMELINE = registerSoundEvents("exponentialtimeline");
     public static final RegistryObject<SoundEvent> LETMESEEYOURMIND = registerSoundEvents("letmeseeyourmind");
+    public static final RegistryObject<SoundEvent> BADPIGGIES = registerSoundEvents("badpiggies");
 
 
 
