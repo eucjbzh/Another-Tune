@@ -303,12 +303,6 @@ public class ModItems {
             () -> new RecordItem(6, ModSounds.JOURNYTOTHEONE, new Item.Properties().stacksTo(1),4317));
     public static final RegistryObject<Item> BOOGIEBACK = ITEMS.register("boogie_back_music_disc",
             () -> new RecordItem(6, ModSounds.BOOGIEBACK, new Item.Properties().stacksTo(1),3917));
-    public static final RegistryObject<Item> BELIEVE = ITEMS.register("believe_music_disc",
-            () -> new RecordItem(6, ModSounds.BELIEVE, new Item.Properties().stacksTo(1),4157));
-    public static final RegistryObject<Item> BACKU = ITEMS.register("back__u_music_disc",
-            () -> new RecordItem(6, ModSounds.BACKU, new Item.Properties().stacksTo(1),4461));
-    public static final RegistryObject<Item> AFTERTHERAIN = ITEMS.register("after_the_rain_music_disc",
-            () -> new RecordItem(6, ModSounds.AFTERTHERAIN, new Item.Properties().stacksTo(1),4181));
     public static final RegistryObject<Item> MYFAVORITEWINGS = ITEMS.register("my_favorite_wings_music_disc",
             () -> new RecordItem(6, ModSounds.MYFAVORITEWINGS, new Item.Properties().stacksTo(1),3574));
     public static final RegistryObject<Item> MIRAGE = ITEMS.register("mirage_music_disc",

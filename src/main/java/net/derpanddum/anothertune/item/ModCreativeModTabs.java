@@ -137,9 +137,6 @@ public class ModCreativeModTabs {
                         pOutput.accept(ModItems.BOWSETTE.get());
                         pOutput.accept(ModItems.JOURNYTOTHEONE.get());
                         pOutput.accept(ModItems.BOOGIEBACK.get());
-                        pOutput.accept(ModItems.BELIEVE.get());
-                        pOutput.accept(ModItems.BACKU.get());
-                        pOutput.accept(ModItems.AFTERTHERAIN.get());
                         pOutput.accept(ModItems.MYFAVORITEWINGS.get());
                         pOutput.accept(ModItems.MIRAGE.get());
                         pOutput.accept(ModItems.LIKEABIRD.get());

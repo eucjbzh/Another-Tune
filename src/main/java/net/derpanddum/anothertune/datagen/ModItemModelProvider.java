@@ -144,9 +144,6 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.BOWSETTE);
         simpleItem(ModItems.JOURNYTOTHEONE);
         simpleItem(ModItems.BOOGIEBACK);
-        simpleItem(ModItems.BELIEVE);
-        simpleItem(ModItems.BACKU);
-        simpleItem(ModItems.AFTERTHERAIN);
         simpleItem(ModItems.MYFAVORITEWINGS);
         simpleItem(ModItems.MIRAGE);
         simpleItem(ModItems.LIKEABIRD);

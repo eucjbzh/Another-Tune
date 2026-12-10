@@ -908,37 +908,6 @@
     ]
   }
 
-
-  ,"believe": {
-     "sounds": [
-      {
-        "name": "anothertune:believe",
-        "stream": true
-      }
-    ]
-  }
-
-
-  ,"backu": {
-     "sounds": [
-      {
-        "name": "anothertune:backu",
-        "stream": true
-      }
-    ]
-  }
-
-
-  ,"aftertherain": {
-     "sounds": [
-      {
-        "name": "anothertune:aftertherain",
-        "stream": true
-      }
-    ]
-  }
-
-
   ,"myfavoritewings": {
      "sounds": [
       {

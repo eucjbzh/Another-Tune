@@ -133,9 +133,6 @@ public class ModItemTagGenerator extends ItemTagsProvider {
         ItemTagList.add(ModItems.BOWSETTE.get());
         ItemTagList.add(ModItems.JOURNYTOTHEONE.get());
         ItemTagList.add(ModItems.BOOGIEBACK.get());
-        ItemTagList.add(ModItems.BELIEVE.get());
-        ItemTagList.add(ModItems.BACKU.get());
-        ItemTagList.add(ModItems.AFTERTHERAIN.get());
         ItemTagList.add(ModItems.MYFAVORITEWINGS.get());
         ItemTagList.add(ModItems.MIRAGE.get());
         ItemTagList.add(ModItems.LIKEABIRD.get());

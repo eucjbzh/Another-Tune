@@ -125,9 +125,6 @@ public class ModSounds {
     public static final RegistryObject<SoundEvent> BOWSETTE = registerSoundEvents("bowsette");
     public static final RegistryObject<SoundEvent> JOURNYTOTHEONE = registerSoundEvents("journytotheone");
     public static final RegistryObject<SoundEvent> BOOGIEBACK = registerSoundEvents("boogieback");
-    public static final RegistryObject<SoundEvent> BELIEVE = registerSoundEvents("believe");
-    public static final RegistryObject<SoundEvent> BACKU = registerSoundEvents("backu");
-    public static final RegistryObject<SoundEvent> AFTERTHERAIN = registerSoundEvents("aftertherain");
     public static final RegistryObject<SoundEvent> MYFAVORITEWINGS = registerSoundEvents("myfavoritewings");
     public static final RegistryObject<SoundEvent> MIRAGE = registerSoundEvents("mirage");
     public static final RegistryObject<SoundEvent> LIKEABIRD = registerSoundEvents("likeabird");
